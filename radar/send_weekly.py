@@ -147,7 +147,7 @@ body{margin:0;background:#eef1f6;font-family:-apple-system,"PingFang SC","Micros
 <div class="hero"><h1>周末实验室开源周刊</h1>
 <p>%s · 本周共 %d 个项目，按 Star 增速精选 Top %d</p></div>
 %s
-<p class="foot">由 zishuo 的 GitHub 雷达自动生成 · 每周五 17:00</p>
+<p class="foot">由 Mori 的 GitHub 雷达自动生成 · 每周五 17:00</p>
 </div></body></html>''' % (esc(week_start or datetime.now().strftime('%Y-%m-%d')), len(items), len(items), ''.join(cards))
 
 def send_mail(env, subject, html, test=False):

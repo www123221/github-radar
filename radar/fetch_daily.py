@@ -46,7 +46,7 @@ def gh_search(q, token, per_page=10, sort='stars'):
         'q': q, 'sort': sort, 'order': 'desc', 'per_page': per_page})
     req = urllib.request.Request(url, headers={
         'Accept': 'application/vnd.github+json',
-        'User-Agent': 'zishuo-github-radar',
+        'User-Agent': 'mori-github-radar',
     })
     if token:
         req.add_header('Authorization', 'Bearer ' + token)
