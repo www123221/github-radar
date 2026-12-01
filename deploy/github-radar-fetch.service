@@ -1,0 +1,11 @@
+[Unit]
+Description=GitHub Radar - daily fetch
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/bin/python3 /opt/github-radar/fetch_daily.py
+Nice=10
+MemoryMax=128M

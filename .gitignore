@@ -1,0 +1,28 @@
+# 密钥与本地配置
+.env
+.env.*
+radar.env
+config.json
+*.local
+
+# 运行数据
+data/
+weekly_pool.json
+seen.json
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node（如果以后加前端构建）
+node_modules/
+
+# 日志与临时文件
+*.log
+*.tmp
+.DS_Store

@@ -1,0 +1,3 @@
+# /etc/cron.d/github-radar
+30 7 * * * root /usr/bin/python3 /opt/github-radar/fetch_daily.py >> /var/log/github-radar.log 2>&1
+0 17 * * 5 root /usr/bin/python3 /opt/github-radar/send_weekly.py >> /var/log/github-radar.log 2>&1

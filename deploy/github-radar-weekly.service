@@ -1,0 +1,11 @@
+[Unit]
+Description=GitHub Radar - weekly digest
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/bin/python3 /opt/github-radar/send_weekly.py
+Nice=10
+MemoryMax=192M
